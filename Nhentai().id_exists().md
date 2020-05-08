@@ -2,7 +2,7 @@
 
 Checks the existence of a book by ID.  
 
-Returns `bool`.
+Returns a `bool`.
 
 Example:
 ```python
