@@ -1,4 +1,8 @@
-`Nhentai().id_exists(book_id)`: Checks the existence of a book by ID. Returns `bool`.
+`Nhentai().id_exists(book_id)`  
+
+Checks the existence of a book by ID.  
+
+Returns `bool`.
 
 Example:
 ```python
