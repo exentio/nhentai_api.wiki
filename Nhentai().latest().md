@@ -1,1 +1,1 @@
-Same as `Nhentai().book_info(book_id)`, except it always gets the latest book.
+Same as [`Nhentai().book_info()`](https://github.com/exentio/nhentai_api/wiki/Nhentai().book_info()), except it always gets the latest book.
