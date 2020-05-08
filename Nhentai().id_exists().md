@@ -1,26 +1,13 @@
 `Nhentai().id_exists(book_id)`: Checks the existence of a book by ID. Returns `bool`.
 
-Usage example:
+Example:
 ```
-from nhentai import Nhentai
-nh = Nhentai()
+>>> Nhentai().id_exists(177013)
+True
 
-nh.id_exists(177013)
-```
-Output: `true`
+>>> Nhentai().id_exists(200000)
+False
 
+>>> Nhentai().id_exists("qtgothgf")
+False
 ```
-from nhentai import Nhentai
-nh = Nhentai()
-
-nh.id_exists(200000)
-```
-Output: `false`
-
-```
-from nhentai import Nhentai
-nh = Nhentai()
-
-nh.id_exists("qtgothgf")
-```
-Output: `false`
