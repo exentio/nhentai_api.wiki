@@ -2,6 +2,6 @@
 
 Performs a search. Put your keywords in `user_query`; to get the other pages, use the `page_num` parameter. 
  
-Returns `dict`.  
+Returns a `dict`.  
 
 Example output [here](https://nhentai.net/api/galleries/search?query=erobaldo).
