@@ -1,0 +1,1 @@
+Same as `Nhentai().book_info(book_id)`, except it always gets the latest book.
