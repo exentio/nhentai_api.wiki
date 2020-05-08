@@ -1,4 +1,8 @@
-`Nhentai().book_tags(book_id, return_string = False)`: Gets all the tags of a book, the result is alphabetically sorted. Returns `list` if the ID is the only parameter; instead if `return_string` is set to `True`, it returns a `str`.  
+`Nhentai().book_tags(book_id, return_string = False)`  
+
+Gets all the tags of a book, the result is alphabetically sorted.  
+
+Returns a `list` if the ID is the only parameter; instead if `return_string` is set to `True`, it returns a `str`.  
 
 Example:
 ```python
