@@ -2,7 +2,7 @@
 
 Gets the book title, japanese format.  
 
-Returns `str`.  
+Returns a `str`.  
 If there's no english title, the returned string is `N\A`.  
 
 The japanese characters *should* be in UTF-8.
