@@ -2,6 +2,6 @@
 
 Returns the ID of the latest uploaded book, useful for random generators.  
 
-Returns `int`.  
+Returns an `int`.  
 
 Example output: `177013`
