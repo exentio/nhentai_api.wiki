@@ -1,0 +1,3 @@
+`Nhentai().book_cover(book_id)`: Gets the URL of the cover of a book (a `.jpg` image). Returns `str`.  
+
+Example: `https://t.nhentai.net/galleries/987560/cover.jpg`
