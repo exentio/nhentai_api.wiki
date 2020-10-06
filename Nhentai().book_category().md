@@ -6,8 +6,10 @@ Returns a `str`.
 
 Example:
 
-```>>> Nhentai().book_category(177013)
+```python
+>>> Nhentai().book_category(177013)
 'manga'
 
 >>> Nhentai().book_category(177014)
-'doujinshi'```
+'doujinshi'
+```
