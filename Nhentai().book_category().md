@@ -1,6 +1,6 @@
-Nhentai().book_category(book_id)
+`Nhentai().book_category(book_id)`
 
-Gets the category of the book, either 'manga' or 'doujinshi' (afaik).
+Gets the category of the book, either `manga` or `doujinshi` (afaik).
 
 Returns a `str`.
 
